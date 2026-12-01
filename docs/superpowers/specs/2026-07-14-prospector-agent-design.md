@@ -140,7 +140,7 @@ O portêo do Telegram **substitui** o "humano manda o rascunho" que o Gmail fazi
 ## 12. Estrutura do projeto
 
 ```
-prospector-agent/
+arckhe-prospector-agent/
   pyproject.toml
   .env.example        config.example.json        README.md
   orquestrador/   maquina_estados.py  fila.py  orquestrador.py
