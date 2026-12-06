@@ -1,4 +1,4 @@
-[![arckhe-prospector-agent — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prospector-agent/)
+[![arckhe-prospector-agent — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prospector-agent/guia/)
 
 # Prospector Agent
 
@@ -76,4 +76,4 @@ Baseado no plugin Claude Code `prospector-de-sites` (em `../vendasite`), usado s
 
 ---
 
-_Guia landing: https://linnoff88-dev.github.io/arckhe-prospector-agent/guia/_
+_Guia landing: https://linnoff88-dev.github.io/arckhe-prospector-agent/guia/_/
